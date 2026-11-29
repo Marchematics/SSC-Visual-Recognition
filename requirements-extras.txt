@@ -1,0 +1,12 @@
+-r requirements.txt
+
+# Public-image feature extraction
+timm>=1.0
+torchvision>=0.15
+Pillow>=10.0
+safetensors>=0.4
+pyarrow>=14.0
+huggingface-hub>=0.20
+
+# Quantization baselines
+faiss-cpu>=1.15.1

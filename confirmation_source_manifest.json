@@ -1,0 +1,29 @@
+{
+  "purpose": "Executed locked CIFAR confirmation and full-dimensional OPQ reference",
+  "files": [
+    {
+      "file": "ssc_review_locked_confirmation_20261127.py",
+      "bytes": 8745,
+      "sha256": "acbf664e6fd89ff5c82f4b198dc88001792b71b12ec7032fc4b3e988e70d4497",
+      "verified_remote_source": true
+    },
+    {
+      "file": "ssc_review_locked_verify_20261127.py",
+      "bytes": 5875,
+      "sha256": "a25558084ec9fdf66e230164dda716354832d7ae973a4f40658e43dbfc05f782",
+      "verified_remote_source": true
+    },
+    {
+      "file": "ssc_review_locked_full_opq_20261127.py",
+      "bytes": 8869,
+      "sha256": "a0fd78adc8b32497df22b1d0bd8a649a04e71ce78e13dd5d4bcd33ac8a97f7ad",
+      "verified_remote_source": true
+    },
+    {
+      "file": "ssc_review_locked_full_opq_verify_20261127.py",
+      "bytes": 5098,
+      "sha256": "92ceb21a7970ebf499cd32a7c5e923abdd9615f29f7625913dd57f4f0ed669ff",
+      "verified_remote_source": true
+    }
+  ]
+}
